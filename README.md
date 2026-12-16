@@ -26,7 +26,7 @@ Interested in building efficient systems and continuously improving technical sk
 
 🇧🇷 Portuguese — Native / Fluent  
 🇺🇸 English — Basic
-🇪🇸 Spanish - Basic
+
 
 
 ---
